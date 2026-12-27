@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/lamin1004"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/sq-link?username=lamin1004&title=GitHub&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/sq-link?username=lamin1004&title=GitHub&mode=dark&v=2026-12-25-1" width="24%" alt="GitHub" /></picture></a>
+<a href="https://github.com/lamin1004"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/sq-link?username=lamin1004&title=GitHub&mode=light&v=2026-11-11" />
 </p>
 
 <p align="center">
